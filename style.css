@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.hidden {
+    display: none;
+}
+
+.container{
+    font-family: 'Alan Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+.container.blur {
+    filter: blur(6px);
+    transition: filter 0.25s ease;
+}
+
+img {
+    width: 30%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: contain;
+    border-radius: 1.2rem;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    display: block;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    img{
+        max-height: 50vh;
+        width: 80%;
+    }
+}
+
+#alert-btn {
+    width: 90px;
+    height: 40px;
+    font-weight: 600;
+    font-size: large;
+    color: white;
+    background-color: rgb(27, 203, 62);
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+#alert-btn:hover {
+  cursor: pointer;
+  color: rgb(230, 227, 227);
+  background-color: rgb(45, 182, 45);
+  transform: scale(1.05);
+}
